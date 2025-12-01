@@ -1,0 +1,56 @@
+dataset:  ogbn-arxiv
+node_pointer size:  169344
+edge_list size:  1166243
+------------------------------data load------------------------------ 
+col_split_threshold : 0
+row_split_threshold : 0
+block_size_h : 8192
+A1_edgeList: tensor([ 74555,  76106,  82507,  ..., 168905, 168937, 168973],
+       dtype=torch.int32)
+A1_edgeList: [ 74555  76106  82507 ... 168905 168937 168973]
+A1_nodePointer: tensor([      0,       8,       9,  ..., 1082254, 1082259, 1082268],
+       dtype=torch.int32)
+A1_origin_col_index: tensor([     0,      1,      2,  ..., 169340, 169341, 169342],
+       dtype=torch.int32)
+A1_num_cols: 151903
+A1_num_edges: 1082268
+A2_edgeList: tensor([     9,      9,      9,  ..., 111652,  95048,  55485],
+       dtype=torch.int32)
+A2_nodePointer: tensor([    0,     1,     1,  ..., 83975, 83975, 83975], dtype=torch.int32)
+A2_origin_col_index: tensor([     9,     21,     23,  ..., 169273, 169301, 169310],
+       dtype=torch.int32)
+A2_num_cols: 17440
+A2_num_edges: 83975
+Col preprocess function execution time: 0.018687 seconds
+A11_edgeList: tensor([ 74555,  76106,  82507,  ..., 168905, 168937, 168973],
+       dtype=torch.int32)
+A11_nodePointer: tensor([      0,       8,       9,  ..., 1082254, 1082259, 1082268],
+       dtype=torch.int32)
+A11_nodePointer Size: 140734
+A11_origin_row_index: tensor([     0,      1,      2,  ..., 169340, 169341, 169342],
+       dtype=torch.int32)
+A11_num_rows: 140733
+A11_num_edges: 1082268
+A12_edgeList: tensor([], dtype=torch.int32)
+A12_nodePointer: tensor([0, 0, 0,  ..., 0, 0, 0], dtype=torch.int32)
+A12_origin_row_index: tensor([     9,     19,     20,  ..., 169301, 169309, 169310],
+       dtype=torch.int32)
+A12_num_rows: 28610
+A12_num_edges: 0
+Row preprocess function execution time: 0.007510 seconds
+Block Partition: tensor([362, 244, 259, 360, 353, 392, 337, 406, 358, 370, 286, 338, 430, 394,
+        311, 287, 276,  65], dtype=torch.int32)
+Window Size: 18
+Block Sum: tensor(5828)
+Cube size: tensor(1527775232)
+Cube size(GB): tensor(2.8457)
+Edge to Column: tensor([7757, 7872, 8244,  ..., 1797, 1821, 1846], dtype=torch.int32)
+Edge to Row: tensor([     0,      0,      0,  ..., 140732, 140732, 140732],
+       dtype=torch.int32)
+SGT preprocess function execution time: 0.030835 seconds
+
+
+
+
+TC_Blocks:	5828
+Exp_Edges:	1527775232

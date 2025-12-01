@@ -1,0 +1,48 @@
+[MS_ALLOC_CONF]Runtime config:  enable_vmm:True  vmm_align_size:2MB
+input_features: 
+ [[0.3745  0.9507  0.732   ... 0.317   0.1694  0.5566 ]
+ [0.936   0.696   0.57    ... 0.7256  0.6133  0.4182 ]
+ [0.9326  0.866   0.04523 ... 0.57    0.7627  0.877  ]
+ ...
+ [0.954   0.1367  0.6494  ... 0.6104  0.2458  0.5576 ]
+ [0.1936  0.5176  0.2385  ... 0.203   0.902   0.7197 ]
+ [0.2637  0.4424  0.633   ... 0.187   0.851   0.01842]]
+BLK_H : 8192
+max_num_TC_blocks :  2077
+Sparse to dense time for result1: 14.6506 seconds
+[Tensor(shape=[19744], dtype=Int32, value= [    0,     1,     2 ... 66459, 66461, 66462]), Tensor(shape=[12006], dtype=Int32, value= [  512,   513,   514 ... 65749, 65754, 66462]), Tensor(shape=[18154], dtype=Int32, value= [  485,   486,   487 ... 66459, 66461, 66462]), Tensor(shape=[13139], dtype=Int32, value= [ 5446,  5450,  5451 ... 65471, 65473, 65474]), Tensor(shape=[16874], dtype=Int32, value= [   22,    23,    25 ... 66459, 66461, 66462]), Tensor(shape=[15412], dtype=Int32, value= [ 1513,  1516,  1517 ... 66459, 66461, 66462]), Tensor(shape=[17301], dtype=Int32, value= [  488,   603,   607 ... 66459, 66461, 66462]), Tensor(shape=[66452], dtype=Int32, value= [    0,     1,     2 ... 66460, 66461, 66462]), Tensor(shape=[2614], dtype=Int32, value= [ 1515,  1525,  1550 ... 66460, 66461, 66462])]
+Execution time for edge_arrays: 0.8724 seconds
+max_edge_array :  66452
+A11_numNodes :  66463
+A11_total_size :  1489502208
+144.8
+Execution time : 0.813685 seconds
+144.8
+Execution time : 0.017205 seconds
+144.8
+Execution time : 0.012532 seconds
+144.8
+Execution time : 0.012518 seconds
+144.8
+Execution time : 0.012599 seconds
+144.8
+Execution time : 0.012435 seconds
+144.8
+Execution time : 0.012538 seconds
+144.8
+Execution time : 0.012426 seconds
+144.8
+Execution time : 0.012453 seconds
+144.8
+Execution time : 0.012598 seconds
+144.8
+Execution time : 0.012519 seconds
+144.8
+Execution time : 0.012552 seconds
+144.8
+Execution time : 0.015180 seconds
+144.8
+Execution time : 0.012552 seconds
+144.8
+Execution time : 0.012481 seconds
+Average time : 0.012722 seconds

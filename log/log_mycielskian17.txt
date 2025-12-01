@@ -1,0 +1,143 @@
+[MS_ALLOC_CONF]Runtime config:  enable_vmm:True  vmm_align_size:2MB
+repeat start
+repeat over
+repeat start
+repeat over
+input_features: 
+ [[0.3745  0.9507  0.732   ... 0.317   0.1694  0.5566 ]
+ [0.936   0.696   0.57    ... 0.7256  0.6133  0.4182 ]
+ [0.9326  0.866   0.04523 ... 0.57    0.7627  0.877  ]
+ ...
+ [0.4736  0.1909  0.1696  ... 0.903   0.958   0.9673 ]
+ [0.2974  0.524   0.1608  ... 0.06976 0.807   0.611  ]
+ [0.5625  0.7866  0.4114  ... 0.1389  0.0761  0.121  ]]
+batch_size :  4194304
+BLK_H : 1024
+max_num_TC_blocks :  2225
+Sparse to dense time for result1: 16.7046 seconds
+[Tensor(shape=[70960], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71092], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[67265], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[49830], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69545], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70855], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[58508], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[66921], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69850], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[52921], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71098], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71173], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68686], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[34587], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70717], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[63739], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71164], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[60212], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[66232], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69952], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68687], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68907], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68445], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68112], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[56462], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[65693], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[66967], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68380], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68626], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71125], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68362], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[32685], dtype=Int32, value= [    1,     4,     6 ... 98290, 98301, 98302]), Tensor(shape=[69672], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69737], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[57038], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[71032], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70766], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[59649], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68875], dtype=Int32, value= [    1,     4,     6 ... 98298, 98301, 98302]), Tensor(shape=[67007], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70921], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68991], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[59283], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70892], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69288], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[61672], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70677], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70204], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[57270], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70739], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[52451], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70899], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70425], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[53340], dtype=Int32, value= [    1,     4,     6 ... 98294, 98301, 98302]), Tensor(shape=[69907], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70582], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[69468], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[58770], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[62048], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[58063], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68939], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[70863], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[56505], dtype=Int32, value= [    1,     4,     6 ... 98296, 98301, 98302]), Tensor(shape=[60666], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[67503], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[61750], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[68295], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[65421], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[67779], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302]), Tensor(shape=[59488], dtype=Int32, value= [    1,     4,     6 ... 98300, 98301, 98302])]
+Execution time for edge_arrays: 3.2720 seconds
+max_edge_array :  71173
+A11_numNodes :  71174
+A11_total_size :  4664950784
+2234.0
+c11 time : 1.535082 seconds
+23.22
+c12 time : 0.610916 seconds
+0.0
+c2 time : 0.171201 seconds
+23.22
+Execution time : 2.327217 seconds
+2234.0
+c11 time : 0.075309 seconds
+23.22
+c12 time : 0.021830 seconds
+0.0
+c2 time : 0.022322 seconds
+23.22
+Execution time : 0.121501 seconds
+2234.0
+c11 time : 0.070430 seconds
+23.22
+c12 time : 0.021661 seconds
+0.0
+c2 time : 0.022108 seconds
+23.22
+Execution time : 0.116271 seconds
+2234.0
+c11 time : 0.070467 seconds
+23.22
+c12 time : 0.020994 seconds
+0.0
+c2 time : 0.022964 seconds
+23.22
+Execution time : 0.116463 seconds
+2234.0
+c11 time : 0.070292 seconds
+23.22
+c12 time : 0.020485 seconds
+0.0
+c2 time : 0.022022 seconds
+23.22
+Execution time : 0.114841 seconds
+2234.0
+c11 time : 0.070426 seconds
+23.22
+c12 time : 0.021120 seconds
+0.0
+c2 time : 0.054548 seconds
+23.22
+Execution time : 0.148536 seconds
+2234.0
+c11 time : 0.070895 seconds
+23.22
+c12 time : 0.020742 seconds
+0.0
+c2 time : 0.022149 seconds
+23.22
+Execution time : 0.115842 seconds
+2234.0
+c11 time : 0.072085 seconds
+23.22
+c12 time : 0.020887 seconds
+0.0
+c2 time : 0.022522 seconds
+23.22
+Execution time : 0.117547 seconds
+2234.0
+c11 time : 0.073468 seconds
+23.22
+c12 time : 0.020830 seconds
+0.0
+c2 time : 0.022371 seconds
+23.22
+Execution time : 0.118819 seconds
+2234.0
+c11 time : 0.071342 seconds
+23.22
+c12 time : 0.021139 seconds
+0.0
+c2 time : 0.022262 seconds
+23.22
+Execution time : 0.116839 seconds
+2234.0
+c11 time : 0.070820 seconds
+23.22
+c12 time : 0.020615 seconds
+0.0
+c2 time : 0.022259 seconds
+23.22
+Execution time : 0.115776 seconds
+2234.0
+c11 time : 0.070443 seconds
+23.22
+c12 time : 0.021108 seconds
+0.0
+c2 time : 0.022325 seconds
+23.22
+Execution time : 0.115966 seconds
+2234.0
+c11 time : 0.070547 seconds
+23.22
+c12 time : 0.020816 seconds
+0.0
+c2 time : 0.022290 seconds
+23.22
+Execution time : 0.115715 seconds
+2234.0
+c11 time : 0.070456 seconds
+23.22
+c12 time : 0.020893 seconds
+0.0
+c2 time : 0.022364 seconds
+23.22
+Execution time : 0.115767 seconds
+2234.0
+c11 time : 0.070602 seconds
+23.22
+c12 time : 0.020550 seconds
+0.0
+c2 time : 0.022317 seconds
+23.22
+Execution time : 0.115515 seconds
+Average time : 0.118761 seconds

@@ -1,0 +1,47 @@
+dataset:  dawson5
+node_pointer size:  51538
+edge_list size:  1010777
+------------------------------data load------------------------------ 
+col_split_threshold : 0
+row_split_threshold : 0
+block_size_h : 8192
+A1_edgeList: tensor([    0,     1,     2,  ..., 51534, 51535, 51536], dtype=torch.int32)
+A1_edgeList: [    0     1     2 ... 51534 51535 51536]
+A1_nodePointer: tensor([      0,       1,       2,  ..., 1010729, 1010747, 1010777],
+       dtype=torch.int32)
+A1_origin_col_index: tensor([    0,     1,     2,  ..., 51534, 51535, 51536], dtype=torch.int32)
+A1_num_cols: 51537
+A1_num_edges: 1010777
+A2_edgeList: tensor([], dtype=torch.int32)
+A2_nodePointer: tensor([0, 0, 0,  ..., 0, 0, 0], dtype=torch.int32)
+A2_origin_col_index: tensor([], dtype=torch.int32)
+A2_num_cols: 0
+A2_num_edges: 0
+Col preprocess function execution time: 0.009508 seconds
+A11_edgeList: tensor([    0,     1,     2,  ..., 51534, 51535, 51536], dtype=torch.int32)
+A11_nodePointer: tensor([      0,       1,       2,  ..., 1010729, 1010747, 1010777],
+       dtype=torch.int32)
+A11_nodePointer Size: 51538
+A11_origin_row_index: tensor([    0,     1,     2,  ..., 51534, 51535, 51536], dtype=torch.int32)
+A11_num_rows: 51537
+A11_num_edges: 1010777
+A12_edgeList: tensor([], dtype=torch.int32)
+A12_nodePointer: tensor([0], dtype=torch.int32)
+A12_origin_row_index: tensor([], dtype=torch.int32)
+A12_num_rows: 0
+A12_num_edges: 0
+Row preprocess function execution time: 0.004658 seconds
+Block Partition: tensor([272, 297, 301, 287, 327, 340,  95], dtype=torch.int32)
+Window Size: 7
+Block Sum: tensor(1919)
+Cube size: tensor(503054336)
+Cube size(GB): tensor(0.9370)
+Edge to Column: tensor([   0,    1,    2,  ..., 3021, 3022, 3023], dtype=torch.int32)
+Edge to Row: tensor([    0,     1,     2,  ..., 51536, 51536, 51536], dtype=torch.int32)
+SGT preprocess function execution time: 0.029389 seconds
+
+
+
+
+TC_Blocks:	1919
+Exp_Edges:	503054336

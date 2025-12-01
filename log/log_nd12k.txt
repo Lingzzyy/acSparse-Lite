@@ -1,0 +1,49 @@
+[MS_ALLOC_CONF]Runtime config:  enable_vmm:True  vmm_align_size:2MB
+input_features: 
+ [[0.3745  0.9507  0.732   ... 0.317   0.1694  0.5566 ]
+ [0.936   0.696   0.57    ... 0.7256  0.6133  0.4182 ]
+ [0.9326  0.866   0.04523 ... 0.57    0.7627  0.877  ]
+ ...
+ [0.777   0.8613  0.668   ... 0.8516  0.4019  0.926  ]
+ [0.8794  0.5464  0.8457  ... 0.659   0.8877  0.9673 ]
+ [0.724   0.7456  0.2078  ... 0.8174  0.7373  0.1664 ]]
+batch_size :  4194304
+BLK_H : 8192
+max_num_TC_blocks :  741
+Sparse to dense time for result1: 14.8219 seconds
+[Tensor(shape=[20107], dtype=Int32, value= [    0,     1,     2 ... 35963, 35966, 35970]), Tensor(shape=[23695], dtype=Int32, value= [    0,     1,     2 ... 35994, 35995, 35999]), Tensor(shape=[17698], dtype=Int32, value= [    0,     2,     4 ... 35811, 35998, 35999]), Tensor(shape=[23212], dtype=Int32, value= [    0,     1,     4 ... 35997, 35998, 35999]), Tensor(shape=[9424], dtype=Int32, value= [ 4016,  4106,  4159 ... 35997, 35998, 35999])]
+Execution time for edge_arrays: 0.9668 seconds
+max_edge_array :  23695
+A11_numNodes :  36000
+A11_total_size :  772014080
+225.9
+Execution time : 0.892790 seconds
+225.9
+Execution time : 0.012684 seconds
+225.9
+Execution time : 0.007533 seconds
+225.9
+Execution time : 0.007402 seconds
+225.9
+Execution time : 0.007428 seconds
+225.9
+Execution time : 0.007422 seconds
+225.9
+Execution time : 0.007517 seconds
+225.9
+Execution time : 0.007386 seconds
+225.9
+Execution time : 0.007397 seconds
+225.9
+Execution time : 0.007509 seconds
+225.9
+Execution time : 0.007521 seconds
+225.9
+Execution time : 0.007501 seconds
+225.9
+Execution time : 0.007539 seconds
+225.9
+Execution time : 0.007517 seconds
+225.9
+Execution time : 0.010494 seconds
+Average time : 0.007705 seconds
